@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+//         //1 setTimeout()
+
+//         setTimeout(function(){
+//         console.log("SetTimeout")
+//     },1000);
+
+//     //2 setInterval()
+
+//     setInterval(()=>{
+//         console.log("print every 10 sec")
+//     },1000);
+
+//     //clearTimeout()
+
+//     let time=setTimeout(()=>{
+//         console.log("Did not print anything")
+
+//     },2000)
+//     clearTimeout(time)
+
+//     //clearInterval
+
+//    let count=0;
+//    let counter=setInterval(()=>{
+//     count++;
+//     console.log(count)
+//     if(count==10){
+//         clearInterval(counter)
+//     }
+//    },1000)
+
+   //asyn
+
+   async function name() {
+    try{
+    let result= await fetch('https://dummyjson.com/test');
+    let output=await result.json();
+    console.log(output)
+    }
+    catch(err){
+        console.log(err)
+
+    }
+   }
+   name()
+
+
+    </script>
+</body>
+</html>

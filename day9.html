@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Navbar</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background-color:cyan;
+    }
+     
+    
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .nav-right a {
+      text-decoration: none;
+      color: #333;
+    }
+
+    .nav-right input {
+      padding: 6px 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">
+        <img  style="border-radius:50%;width: 60px;" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGjVV2YtOlqpoz14GH_j3ezCXyriptGCc-YA&s">
+    </div>
+
+    <div class="nav-right">
+      <a href="#">About</a>
+      <a href="#">Products</a>
+      <input type="text" placeholder="Search" style="border-radius: 30px;">
+    </div>
+  </nav>
+
+</body>
+</html>

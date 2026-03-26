@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>DOM Tasks</title>
+</head>
+
+<body>
+<!-- 1 -->
+<h3>Task 1: Change Text</h3>
+<h2 id="head">Welcome</h2>
+<button onclick="changeText()">Change Text</button>
+
+<br><br>
+
+<!-- 2 -->
+<h3>Task 2: Change Color</h3>
+<div id="box" onclick="changeColor()" style="width:150px;height:80px;border:1px solid black;text-align:center;line-height:80px;">
+Color Box
+</div>
+
+<br><br>
+
+<!-- 3 -->
+<h3>Task 3: Change Style on Hover</h3>
+<div id="card"
+onmouseover="hoverOn()"
+onmouseout="hoverOut()"
+style="width:150px;height:80px;border:1px solid black;text-align:center;line-height:80px;">
+Hover Me!
+</div>
+
+<br><br>
+
+<!-- Task 4 -->
+<h3>Task 4: Count Clicks</h3>
+<button onclick="countClick()">Click Me</button>
+<p id="count">0</p>
+
+
+<script>
+
+function changeText(){
+    document.getElementById("head").textContent = "Hello Students!";
+}
+
+function changeColor(){
+    let box = document.getElementById("box");
+    box.style.backgroundColor = "yellow";
+    box.style.color = "red";
+}
+
+function hoverOn(){
+    document.getElementById("card").style.backgroundColor = "green";
+}
+
+function hoverOut(){
+    document.getElementById("card").style.backgroundColor = "white";
+}
+
+let clicks = 0;
+
+function countClick(){
+    clicks++;
+    document.getElementById("count").textContent = clicks;
+}
+
+</script>
+
+</body>
+</html>

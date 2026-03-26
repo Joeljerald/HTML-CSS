@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Form Example</title>
+
+<script>
+
+document.addEventListener("DOMContentLoaded", ()=>{
+
+    let form = document.getElementById("form")
+
+    form.addEventListener("submit",(e)=>{
+
+        e.preventDefault()
+
+        let username = document.getElementById("Username").value
+        let password = document.getElementById("Password").value
+
+        console.log("Form Submitted")
+        console.log("Username:", username)
+        console.log("Password:", password)
+
+    })
+
+})
+
+</script>
+
+</head>
+
+<body>
+
+<form id="form">
+
+<label>Username</label>
+<input type="text" id="Username" placeholder="Enter your name">
+<br><br>
+
+<label>Password</label>
+<input type="password" id="Password" placeholder="Enter your password">
+<br><br>
+
+<button type="submit">Submit</button>
+
+</form>
+
+</body>
+</html>
